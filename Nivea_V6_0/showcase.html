@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NIVEA · 月廊 | V6.0</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10162b;color:#f1edf7;font:14px "Segoe UI","Microsoft Yahei",sans-serif}a{color:inherit;text-decoration:none}button{color:inherit;font:inherit;cursor:pointer;background:none;border:none}a:hover,button:hover{color:#f6d3aa}
+#cover{display:none}#cover:target{height:100vh;display:grid;grid-template-columns:45% 27.5% 27.5%;grid-template-rows:56% 44%;background:#c1afa4;gap:1px;overflow:hidden}
+#cover:target~main{display:none}#cover img{width:100%;height:100%;object-fit:cover}#cover>img:first-child{grid-row:1/3}
+#cover section{grid-column:2/4;position:relative;overflow:hidden;background:#161b35}
+#cover section img{object-position:50% 21%}
+#cover header{position:absolute;inset:0;padding:7% 5%;display:flex;flex-direction:column;justify-content:end;background:linear-gradient(0deg,rgba(10,14,36,.87),transparent 43%)}
+#cover b,h1{font:normal 5vw Georgia,serif;letter-spacing:.14em}
+#cover small{color:#f5dabe;font-size:1.04vw;letter-spacing:.32em;padding-left:.3vw}
+main{margin:auto;min-height:100svh;display:grid;grid-template-columns:1fr clamp(310px,31vw,530px)}
+article{height:100svh;display:grid;grid-template-columns:1fr;grid-template-rows:1fr auto;min-width:0;background:radial-gradient(ellipse at 50% 50%,#333959,#0a0f23 84%)}
+figure{margin:0;position:relative}figure>*{position:absolute;width:100%;height:100%;object-fit:contain}figure img{cursor:zoom-in}
+footer{display:flex;align-items:center;gap:22px;padding:.7rem 1.4rem;color:#c8c2db;background:#0e1326;font-size:13px}footer button{font-size:24px}#number{margin-right:auto;font-variant-numeric:tabular-nums}
+aside{padding:clamp(20px,3vw,60px);border-left:1px solid #323550;display:flex;flex-direction:column;justify-content:center;max-height:100svh;overflow:auto;background:linear-gradient(145deg,#1f2644,#11162b)}
+h1{font-size:clamp(31px,3vw,64px);margin:0}i{font:12px Georgia;color:#ddc2a6;letter-spacing:.24em}
+.menu{display:grid;grid-template-columns:repeat(3,1fr);gap:1vh .6vw}
+.menu button{padding:0 0 6px;overflow:hidden;border:1px solid transparent;color:#cdcbe0;font-size:13px}
+.menu img{width:100%;height:clamp(38px,9vh,132px);object-fit:cover;object-position:50% 26%;display:block;margin-bottom:6px}
+button[aria-pressed=true],.menu button:hover{border-color:#dbbda4;color:#f5dfbf;background:#302f47}
+#play{margin:3vh 0 2vh;border:1px solid #8b839b;text-align:left;padding:14px;display:flex;justify-content:space-between;gap:5px}#play small{align-self:center;font-variant-numeric:tabular-nums}
+nav{display:flex;justify-content:space-between;margin-top:2.6vh;border-top:1px solid #3c415f;padding-top:1.8vh;color:#e6ceb8;font-size:13px}
+@media(max-width:780px),(max-height:610px){main{display:block}article{height:66svh}aside{max-height:none}footer{gap:12px}.menu{gap:10px}.menu img{height:110px}}
+</style>
+<div id="cover">
+<img src="renders/hero.png" alt="月廊全身">
+<section><img src="renders/turn.png" alt="回眸"><header><b>NIVEA</b><small>月廊　 /　 MOON GALLERY　 ·　 V6.0</small></header></section>
+<img src="renders/wing.png" alt="后发与翼膜" style="object-position:center 18%"><img src="renders/heart.png" alt="抚心" style="object-position:50% 12%">
+</div>
+<main>
+<article>
+<figure><video controls loop playsinline preload="metadata" poster="renders/hero.png" src="renders/Nivea_6.0.mp4"></video><img id="photo" alt="展示" hidden></figure>
+<footer><button id="prev" aria-label="上一张">‹</button><span id="number" aria-live="polite">月廊</span><a id="file" target="_blank">查看原图 ↗</a><button id="next" aria-label="下一张">›</button></footer>
+</article>
+<aside><h1>NIVEA</h1><i>月廊　·　MOON GALLERY　/　6.0</i>
+<button id="play">▷　播放六段动作 <small>00:25.67　 /　24 fps</small></button>
+<div class="menu"></div><nav><a href="Nivea_V6.0.blend" download>Blender 工程 ↓</a><a href="contact.html">行礼对照</a><a href="README.md">制作记录 ↗</a></nav></aside>
+</main>
+<script>
+const items='hero 月廊 29,front 正面 1,profile 侧面 24,back 背面 86,bow 行礼 169,heart 抚心 265,welcome 迎宾 370,turn 回眸 465,joy 轻晃 580,gaze 眼神 424,wing 发梢与翼 87,train 裙摆 563'.split(',').map(x=>x.split(' '));
+const $=s=>document.querySelector(s),movie=$('video'),photo=$('#photo'),play=$('#play'),file=$('#file')
+let index=-1;
+const buttons=items.map(([key,name],i)=>{
+ const b=document.createElement('button')
+ b.innerHTML='<img alt="" src="renders/'+key+'.png">'+name
+ b.onclick=()=>show(i);$('.menu').append(b);return b})
+function show(i,run=false){
+ index=(i+14)%13-1
+ const video=index<0
+ movie.hidden=!video;photo.hidden=video
+ play.setAttribute('aria-pressed',video)
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',index===i))
+ if(video){
+   file.href=movie.src;file.textContent='打开影片 ↗'
+   $('#number').textContent='六段动作　 /　616 帧'
+   if(run)movie.play()
+ }else{
+   movie.pause()
+   const [key,title,n]=items[index]
+   file.href=photo.src='renders/'+key+'.png';photo.alt=title
+   file.textContent='查看原图 ↗'
+   $('#number').textContent=title+'　 /　F'+n.padStart(3,'0')
+ }
+}
+photo.onclick=()=>file.click();play.onclick=()=>show(-1,true)
+$('#prev').onclick=()=>show(index-1);$('#next').onclick=()=>show(index+1)
+document.addEventListener('keydown',e=>{
+ if(e.target===movie)return
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft')show(index+(e.key==='ArrowRight'?1:-1))
+})
+show(0)
+</script></html>
