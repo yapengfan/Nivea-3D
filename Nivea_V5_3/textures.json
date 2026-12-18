@@ -1,0 +1,382 @@
+[
+  {
+    "image": "413 | Lid registration",
+    "path": "//textures/413_Lid_registration.png",
+    "pixels": [
+      1920,
+      768
+    ],
+    "color_space": "Non-Color",
+    "sha256": "9ee2ecef6b30b59119d9ab572102b908505b871fa6fa9108659727d6c19d8b49"
+  },
+  {
+    "image": "413 | Lower rim",
+    "path": "//textures/413_Lower_rim.png",
+    "pixels": [
+      1920,
+      768
+    ],
+    "color_space": "sRGB",
+    "sha256": "bdc9870f3c5f3d2a1f6667b5e71aa00e35733c7aef246025a5e53e70c97a347b"
+  },
+  {
+    "image": "413 | Plum upper lash • blink",
+    "path": "//textures/413_Plum_upper_lash.png",
+    "pixels": [
+      3840,
+      1536
+    ],
+    "color_space": "sRGB",
+    "sha256": "42486348f7703bff5524623b0e188184e07b195d6f345403b41e6ff32215453f"
+  },
+  {
+    "image": "413 | Upper pigment bounds",
+    "path": "//textures/413_Upper_pigment_bounds.png",
+    "pixels": [
+      1920,
+      768
+    ],
+    "color_space": "Non-Color",
+    "sha256": "f0549f6d7868084e81765bd92840ffd6c2aaad3e8f00e13ba1b627e489cd7c9a"
+  },
+  {
+    "image": "413 | Violet iris pair",
+    "path": "//textures/413_Violet_iris_pair.png",
+    "pixels": [
+      3840,
+      1536
+    ],
+    "color_space": "sRGB",
+    "sha256": "2eb9430f9d6fe78d36304fb6f8db786e4c25c9a5dd6136ad928a89af5d7f91a4"
+  },
+  {
+    "image": "415 | High collar • pearl and drawn thread",
+    "path": "//textures/415_High_collar.png",
+    "pixels": [
+      2304,
+      3456
+    ],
+    "color_space": "Non-Color",
+    "sha256": "190354d7af7506ade8f9da5e5a50b7fb9e09c9185e7d3165ef2ff9a3365e02b8"
+  },
+  {
+    "image": "415 | Ivory growth rings",
+    "path": "//textures/415_Ivory_growth_rings.png",
+    "pixels": [
+      1024,
+      2048
+    ],
+    "color_space": "Non-Color",
+    "sha256": "be92603eac17bfcedde011c6e5eb697efd916581e6d684dec0e1bc5cf26c27bb"
+  },
+  {
+    "image": "415 | Lapped pearl scales",
+    "path": "//textures/415_Lapped_pearl_scales.png",
+    "pixels": [
+      1536,
+      3584
+    ],
+    "color_space": "Non-Color",
+    "sha256": "f682b73cb6d1ff8b78f582e9c82b15971d307772c3773203801f235b7152009c"
+  },
+  {
+    "image": "415 | Lilac water • lower lashes and crease",
+    "path": "//textures/415_Lilac_water.png",
+    "pixels": [
+      3840,
+      1536
+    ],
+    "color_space": "Non-Color",
+    "sha256": "b4f4339ff0de35fc2a75b9b10d8b15156a08e575df81b9c77fc170a1c3f322a7"
+  },
+  {
+    "image": "415 | Silk knot • chevron plies and double selvedge",
+    "path": "//textures/415_Silk_knot.png",
+    "pixels": [
+      1024,
+      512
+    ],
+    "color_space": "Non-Color",
+    "sha256": "6cd26c164d200fbcef9579243158a836c916354fb7227fac52c7856f4b365ade"
+  },
+  {
+    "image": "415 | Slipper • piping and diamonds",
+    "path": "//textures/415_Slipper.png",
+    "pixels": [
+      2048,
+      1280
+    ],
+    "color_space": "Non-Color",
+    "sha256": "97b780bce254b2eb722f567cd7f178920dfae889a92261a59020a5fad16775c5"
+  },
+  {
+    "image": "415 | Translucent wing spars",
+    "path": "//textures/415_Translucent_wing_spars.png",
+    "pixels": [
+      2048,
+      1920
+    ],
+    "color_space": "Non-Color",
+    "sha256": "cf2221459cad1769cd5b285efd35048855444d57dc8910930916c4193c890c89"
+  },
+  {
+    "image": "416 | Garter • three folded plies (pigment, relief, gloss)",
+    "path": "//textures/416_Garter.png",
+    "pixels": [
+      1024,
+      256
+    ],
+    "color_space": "Non-Color",
+    "sha256": "9805f9a922fab177bc446e425c40f6574597336b06dea375a0df2471b1a78757"
+  },
+  {
+    "image": "416 | Lilac crystal • kite cut and window reflections",
+    "path": "//textures/416_Lilac_crystal.png",
+    "pixels": [
+      512,
+      512
+    ],
+    "color_space": "sRGB",
+    "sha256": "d03aad53e5812d95793585ffd5ab8c29d1ea3d217f625c5e59b5af876616081a"
+  },
+  {
+    "image": "416 | Ribbon • silver jacquard (pigment, relief, foil)",
+    "path": "//textures/416_Ribbon.png",
+    "pixels": [
+      1024,
+      512
+    ],
+    "color_space": "Non-Color",
+    "sha256": "f1c30358942ee77315c19007d35e871897d6f17661d6d2587c492bbbe4cc772f"
+  },
+  {
+    "image": "416 | Silver inlay • scored lozenges",
+    "path": "//textures/416_Silver_inlay.png",
+    "pixels": [
+      768,
+      768
+    ],
+    "color_space": "Non-Color",
+    "sha256": "76f51180657d9c8923dca4199006ab25a792dda79a65cdb86fc0443b5c784d87"
+  },
+  {
+    "image": "416 | Tassel weave • R tint, G relief, B roughness",
+    "path": "//textures/tassel_weave.png",
+    "pixels": [
+      1536,
+      768
+    ],
+    "color_space": "Non-Color",
+    "sha256": "3c3e3baac6853faf49778b50437f05c57d794bb403d687a9cebbb8ddb4bae86b"
+  },
+  {
+    "image": "416 | Twisted silk grayscale",
+    "path": "//textures/416_Twisted_silk_grayscale.png",
+    "pixels": [
+      512,
+      512
+    ],
+    "color_space": "Non-Color",
+    "sha256": "9609f97470962c983c37d44b4f195649e64b330ff9cd1b0abbf164505633cfd1"
+  },
+  {
+    "image": "417 | 01 · Six-plait scallop and pearls",
+    "path": "//textures/selvedge.png",
+    "pixels": [
+      1280,
+      896
+    ],
+    "color_space": "Non-Color",
+    "sha256": "fcda51720e7c26272294ac1991b3752602b05e553bd95efb9eb8d7c43e3a7017"
+  },
+  {
+    "image": "417 | 02 · Pearl damask and twill",
+    "path": "//textures/damask.png",
+    "pixels": [
+      1024,
+      1024
+    ],
+    "color_space": "Non-Color",
+    "sha256": "086198a84193fb94576c456f98e061de1bdaa61f378a9cef4d658e4c20896426"
+  },
+  {
+    "image": "417 | 03 · Draped satin / front gathers",
+    "path": "//textures/gathers.png",
+    "pixels": [
+      3072,
+      2048
+    ],
+    "color_space": "Non-Color",
+    "sha256": "56ff5653ad82a8a8abf86a25e71ef4113c6ad8b4d38d7fe40213203c6f8d9000"
+  },
+  {
+    "image": "419 | Ivory · axial grain and growth rims",
+    "path": "//textures/Ivory.png",
+    "pixels": [
+      1536,
+      2304
+    ],
+    "color_space": "Non-Color",
+    "sha256": "1e9956d3c388958be1ee38703e46bc382eca0c193c36c144bb285c1f0d5f77aa"
+  },
+  {
+    "image": "419 | Lapped scales · relief and luster",
+    "path": "//textures/Lapped_scales.png",
+    "pixels": [
+      2048,
+      4096
+    ],
+    "color_space": "Non-Color",
+    "sha256": "2ccd74cb3aaaa1575fe32ef3e9c9de78a63354fbb213bf34fe8cd0dfd5f65cda"
+  },
+  {
+    "image": "419 | Wing • folded silk & fine veins",
+    "path": "//textures/Wing.png",
+    "pixels": [
+      2304,
+      2112
+    ],
+    "color_space": "Non-Color",
+    "sha256": "5b39c9c53407f2ac6c7c2197c5635426a019016b3794b5c6cd34dd847a359447"
+  },
+  {
+    "image": "420 | Pearl lacquer • lunula and free edge",
+    "path": "//textures/Pearl_lacquer.png",
+    "pixels": [
+      1280,
+      640
+    ],
+    "color_space": "Non-Color",
+    "sha256": "275595f49f854f6ac963283238e1c893c0f8fa70e0965bf295febdad81fa14a6"
+  },
+  {
+    "image": "Bridal | Halter • linked diamonds and collar",
+    "path": "//textures/Bridal_Halter.png",
+    "pixels": [
+      1352,
+      2048
+    ],
+    "color_space": "Non-Color",
+    "sha256": "9e683181dc4ec7e88c52f899565535899c28e7cb813f53eadbba2f73fb1c6d47"
+  },
+  {
+    "image": "Bridal | Pump • silver edging",
+    "path": "//textures/Bridal_Pump.png",
+    "pixels": [
+      1200,
+      768
+    ],
+    "color_space": "Non-Color",
+    "sha256": "1d45c9b00f0a5f620a806fdd9765b553a7e74277ae42be7c87b5c84e12811a45"
+  },
+  {
+    "image": "Face_Pigment_Repair.png",
+    "path": "//textures/Face_Pigment_Repair.png",
+    "pixels": [
+      324,
+      258
+    ],
+    "color_space": "sRGB",
+    "sha256": "e5ca29e5c978d65d4a4b0cb1874ad141417eb18ec0f33eb3eadab11b1e67bba6"
+  },
+  {
+    "image": "Fringe_Silver_Repair.png",
+    "path": "//textures/Fringe_Silver_Repair.png",
+    "pixels": [
+      426,
+      302
+    ],
+    "color_space": "sRGB",
+    "sha256": "3c40abb5aa8c6192be1b274dc069695a8cfab4201987eecb7677e7c447f5deb6"
+  },
+  {
+    "image": "GPT_Hem_Stitch.png",
+    "path": "//textures/GPT_Hem_Stitch.png",
+    "pixels": [
+      768,
+      768
+    ],
+    "color_space": "Non-Color",
+    "sha256": "58456c6e40c7af48249d326eb9529696353a8480cc779d347a247dae88ccd693"
+  },
+  {
+    "image": "Halter_weave_underlay.png",
+    "path": "//textures/Halter_weave_underlay.png",
+    "pixels": [
+      256,
+      1024
+    ],
+    "color_space": "sRGB",
+    "sha256": "c951db489663cd0b667eb75131ebaf3f29eaba18eebc1a05f314a5f0d0baa219"
+  },
+  {
+    "image": "Left_Cascade_Clean_Silk.png",
+    "path": "//textures/Left_Cascade_Clean_Silk.png",
+    "pixels": [
+      168,
+      221
+    ],
+    "color_space": "sRGB",
+    "sha256": "c20ca0463606690ccf26db41afc85e9aed191c529e520d7271ef9bd3b26135c4"
+  },
+  {
+    "image": "Moonlight | combed fibre • pigment relief glints",
+    "path": "//textures/Moonlight_combed_fibre.png",
+    "pixels": [
+      640,
+      2048
+    ],
+    "color_space": "Non-Color",
+    "sha256": "516c3541baabc3eb6e95e2492417f5e794f108d854b73306a2fde61380d66e7a"
+  },
+  {
+    "image": "Satin_Embroidery_4K.png",
+    "path": "//textures/Satin_Embroidery_4K.png",
+    "pixels": [
+      4096,
+      4096
+    ],
+    "color_space": "Non-Color",
+    "sha256": "ccea44f553c99cb68fa5ac845edebdf9874ce6400446ba6039ade63cefa26047"
+  },
+  {
+    "image": "Source_EdgeRelief_4K.png",
+    "path": "//textures/Source_EdgeRelief_4K.png",
+    "pixels": [
+      4096,
+      4096
+    ],
+    "color_space": "Non-Color",
+    "sha256": "2793ef9f0276ef875c2cc14d2213906b1596eda3d89a2ce1cc57ef666aff34b7"
+  },
+  {
+    "image": "tripo_image_a1fc0bdd_0",
+    "path": "//textures/Source_Color_4K.jpg",
+    "pixels": [
+      4096,
+      4096
+    ],
+    "color_space": "sRGB",
+    "sha256": "19fa5bb73758529b727b71d3d1466988ac3694a337f0dff1eff8f732db50a5fa"
+  },
+  {
+    "image": "V410 | Pearl ribbon • tone height glint",
+    "path": "//textures/V410_Pearl_Strokes.png",
+    "pixels": [
+      2048,
+      3584
+    ],
+    "color_space": "Non-Color",
+    "sha256": "813cb4de7799ef17458e485a540733ccf9cfc62a46b9031624416a764a4ca111"
+  },
+  {
+    "image": "V49 | Silver brush • tone - relief - glint",
+    "path": "//textures/V49_LockBrush_4096.png",
+    "pixels": [
+      4096,
+      4096
+    ],
+    "color_space": "Non-Color",
+    "sha256": "7c58b6765cec462c8196e925399d7575b3645d209b0cf6fd17fe06fd62a51d6d"
+  }
+]
