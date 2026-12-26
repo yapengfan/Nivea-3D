@@ -1,0 +1,3918 @@
+[
+ {
+  "name": "GPT_Body_Hair_Costume",
+  "kind": "MESH",
+  "coll": [
+   "01  Body and garments"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    -260.085,
+    -285.611,
+    -499.756
+   ],
+   [
+    244.874,
+    276.027,
+    314.209
+   ]
+  ],
+  "verts": 7022,
+  "polys": 7842,
+  "tris": 12755,
+  "base_tris": 12953,
+  "base_faces": 7991,
+  "base_vertices": 7022,
+  "by_material": {
+   "Bridal | Train • pearl satin": 2795,
+   "Bridal | Ruche • organza.R": 1316,
+   "Bridal | Pump • soft patent": 472,
+   "415 | Transition around collar": 1830,
+   "416 | Lilac jacquard • shoe straps and ankle band": 79,
+   "Petal | Shoulders and limbs": 917,
+   "Couture | clasp silver": 216,
+   "Skin | covered thighs and knees": 674,
+   "Bridal | Bound hip seam": 409,
+   "Bridal | Guipure • princess seam": 2896,
+   "V415 | Archived clasp anchors": 538,
+   "Bridal | Silver • cool bezel": 42,
+   "Petal | Knee warmth": 330,
+   "416 | Pearl jacquard • wrist cuffs": 241
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ],
+   [
+    "CORRECTIVE_SMOOTH",
+    "510 | Soften underarm on lift",
+    true,
+    true
+   ],
+   [
+    "NODES",
+    "550 | Train • settling",
+    true,
+    true
+   ],
+   [
+    "NODES",
+    "550 | Drape facing",
+    true,
+    true
+   ],
+   [
+    "NODES",
+    "621 | Retire original garter relief.R",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Hand.R",
+  "kind": "MESH",
+  "coll": [
+   "01  Body and garments"
+  ],
+  "parent": "GPT_Body_Hair_Costume",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    79.121,
+    -256.8,
+    -31.101
+   ],
+   [
+    152.243,
+    -194.58,
+    53.467
+   ]
+  ],
+  "verts": 1979,
+  "polys": 1969,
+  "tris": 3938,
+  "base_tris": 927,
+  "base_faces": 521,
+  "base_vertices": 469,
+  "by_material": {
+   "Petal | Knuckles and fingertips.R": 3938
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ],
+   [
+    "SUBSURF",
+    "Hand | rounded finger contours",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Sleeve | upper flounce.R",
+  "kind": "MESH",
+  "coll": [
+   "01  Body and garments"
+  ],
+  "parent": "GPT_Body_Hair_Costume",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    56.885,
+    -152.1,
+    104.248
+   ],
+   [
+    152.1,
+    -75.859,
+    230.225
+   ]
+  ],
+  "verts": 299,
+  "polys": 303,
+  "tris": 521,
+  "base_tris": 521,
+  "base_faces": 303,
+  "base_vertices": 299,
+  "by_material": {
+   "Bridal | Upper sleeve • organza": 521
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Dress | side cascade.L",
+  "kind": "MESH",
+  "coll": [
+   "01  Body and garments"
+  ],
+  "parent": "GPT_Body_Hair_Costume",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    -131.103,
+    73.468,
+    -429.932
+   ],
+   [
+    182.861,
+    256.883,
+    183.35
+   ]
+  ],
+  "verts": 782,
+  "polys": 1373,
+  "tris": 1373,
+  "base_tris": 1373,
+  "base_faces": 1373,
+  "base_vertices": 782,
+  "by_material": {
+   "Bridal | Ruche • organza.L": 1373
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ],
+   [
+    "NODES",
+    "550 | Drape facing",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Hand.L",
+  "kind": "MESH",
+  "coll": [
+   "01  Body and garments"
+  ],
+  "parent": "GPT_Body_Hair_Costume",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    82.151,
+    170.654,
+    -28.221
+   ],
+   [
+    156.991,
+    244.037,
+    54.443
+   ]
+  ],
+  "verts": 1747,
+  "polys": 1736,
+  "tris": 3472,
+  "base_tris": 794,
+  "base_faces": 471,
+  "base_vertices": 403,
+  "by_material": {
+   "Petal | Knuckles and fingertips.L": 3472
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ],
+   [
+    "SUBSURF",
+    "Hand | rounded finger contours",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Sleeve | upper flounce.L",
+  "kind": "MESH",
+  "coll": [
+   "01  Body and garments"
+  ],
+  "parent": "GPT_Body_Hair_Costume",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    56.396,
+    52.422,
+    104.736
+   ],
+   [
+    152.1,
+    127.686,
+    230.225
+   ]
+  ],
+  "verts": 299,
+  "polys": 304,
+  "tris": 521,
+  "base_tris": 521,
+  "base_faces": 304,
+  "base_vertices": 299,
+  "by_material": {
+   "Bridal | Upper sleeve • organza": 521
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Hand | rose nails.L",
+  "kind": "MESH",
+  "coll": [
+   "01  Body and garments"
+  ],
+  "parent": "Hand.L",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    83.177,
+    194.778,
+    -27.244
+   ],
+   [
+    156.582,
+    243.028,
+    -3.17
+   ]
+  ],
+  "verts": 785,
+  "polys": 685,
+  "tris": 1550,
+  "base_tris": 1550,
+  "base_faces": 685,
+  "base_vertices": 785,
+  "by_material": {
+   "420 | Rose pearl • nails": 1550
+  },
+  "modifiers": [
+   [
+    "SURFACE_DEFORM",
+    "Follow finger surfaces",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Hand | rose nails.R",
+  "kind": "MESH",
+  "coll": [
+   "01  Body and garments"
+  ],
+  "parent": "Hand.R",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    79.557,
+    -256.417,
+    -29.885
+   ],
+   [
+    150.26,
+    -215.073,
+    -2.963
+   ]
+  ],
+  "verts": 785,
+  "polys": 685,
+  "tris": 1550,
+  "base_tris": 1550,
+  "base_faces": 685,
+  "base_vertices": 785,
+  "by_material": {
+   "420 | Rose pearl • nails": 1550
+  },
+  "modifiers": [
+   [
+    "SURFACE_DEFORM",
+    "Follow finger surfaces",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Garter | fitted clasps.R",
+  "kind": "MESH",
+  "coll": [
+   "01  Body and garments"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    87.369,
+    -90.447,
+    -108.099
+   ],
+   [
+    170.141,
+    -23.396,
+    -53.999
+   ]
+  ],
+  "verts": 816,
+  "polys": 802,
+  "tris": 1612,
+  "base_tris": 1612,
+  "base_faces": 802,
+  "base_vertices": 816,
+  "by_material": {
+   "416 | Silver • engraved facets": 68,
+   "416 | Crystal • lavender kite cut": 20,
+   "416 | Fittings • brushed rhodium silver": 44,
+   "416 | Lilac tram silk": 1480
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Follow right thigh",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "417 | Piping • train",
+  "kind": "MESH",
+  "coll": [
+   "01  Body and garments"
+  ],
+  "parent": "GPT_Body_Hair_Costume",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    -260.591,
+    -266.511,
+    -498.963
+   ],
+   [
+    245.447,
+    276.391,
+    5.247
+   ]
+  ],
+  "verts": 1101,
+  "polys": 1098,
+  "tris": 2196,
+  "base_tris": 2196,
+  "base_faces": 1098,
+  "base_vertices": 1101,
+  "by_material": {
+   "417 | Silver silk • rolled hem": 2196
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ],
+   [
+    "NODES",
+    "550 | Rolled edge • settling",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "417 | Piping • cascade.R",
+  "kind": "MESH",
+  "coll": [
+   "01  Body and garments"
+  ],
+  "parent": "GPT_Body_Hair_Costume",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    -131.648,
+    -286.014,
+    -430.202
+   ],
+   [
+    183.414,
+    -99.484,
+    170.297
+   ]
+  ],
+  "verts": 645,
+  "polys": 642,
+  "tris": 1284,
+  "base_tris": 1284,
+  "base_faces": 642,
+  "base_vertices": 645,
+  "by_material": {
+   "417 | Silver silk • rolled hem": 1284
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "417 | Piping • cascade.L",
+  "kind": "MESH",
+  "coll": [
+   "01  Body and garments"
+  ],
+  "parent": "Dress | side cascade.L",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    -131.65,
+    76.024,
+    -430.208
+   ],
+   [
+    183.342,
+    257.29,
+    154.469
+   ]
+  ],
+  "verts": 561,
+  "polys": 558,
+  "tris": 1116,
+  "base_tris": 1116,
+  "base_faces": 558,
+  "base_vertices": 561,
+  "by_material": {
+   "417 | Silver silk • rolled hem": 1116
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "417 | Pearl silk underlap",
+  "kind": "MESH",
+  "coll": [
+   "01  Body and garments"
+  ],
+  "parent": "GPT_Body_Hair_Costume",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    122.197,
+    -24.622,
+    155.0
+   ],
+   [
+    199.395,
+    0.702,
+    283.5
+   ]
+  ],
+  "verts": 2119,
+  "polys": 1944,
+  "tris": 3888,
+  "base_tris": 3888,
+  "base_faces": 1944,
+  "base_vertices": 2119,
+  "by_material": {
+   "630 | Underlap with silver thread and amethyst eyes": 3888
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "417 | Follow bodice",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "417 | Halter eyes and pendants",
+  "kind": "MESH",
+  "coll": [
+   "01  Body and garments"
+  ],
+  "parent": "GPT_Body_Hair_Costume",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    121.023,
+    -19.672,
+    161.001
+   ],
+   [
+    180.452,
+    -4.248,
+    298.367
+   ]
+  ],
+  "verts": 1440,
+  "polys": 1324,
+  "tris": 2824,
+  "base_tris": 2824,
+  "base_faces": 1324,
+  "base_vertices": 1440,
+  "by_material": {
+   "416 | Fittings • brushed rhodium silver": 2280,
+   "416 | Crystal • lavender kite cut": 544
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "417 | Follow bodice",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "550 | Organza petal.L",
+  "kind": "MESH",
+  "coll": [
+   "01  Body and garments"
+  ],
+  "parent": "",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    66.135,
+    62.887,
+    178.565
+   ],
+   [
+    139.634,
+    124.599,
+    213.918
+   ]
+  ],
+  "verts": 949,
+  "polys": 864,
+  "tris": 1728,
+  "base_tris": 1728,
+  "base_faces": 864,
+  "base_vertices": 949,
+  "by_material": {
+   "Bridal | Upper sleeve • organza": 1728
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Armlet follow",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "550 | Organza petal.R",
+  "kind": "MESH",
+  "coll": [
+   "01  Body and garments"
+  ],
+  "parent": "",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    66.11,
+    -148.956,
+    178.586
+   ],
+   [
+    139.917,
+    -87.199,
+    213.928
+   ]
+  ],
+  "verts": 949,
+  "polys": 864,
+  "tris": 1728,
+  "base_tris": 1728,
+  "base_faces": 864,
+  "base_vertices": 949,
+  "by_material": {
+   "Bridal | Upper sleeve • organza": 1728
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Armlet follow",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Horn.L",
+  "kind": "MESH",
+  "coll": [
+   "02  Hair horns and tail"
+  ],
+  "parent": "Head and hair | connected shell",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    44.189,
+    9.033,
+    394.287
+   ],
+   [
+    130.615,
+    62.256,
+    499.756
+   ]
+  ],
+  "verts": 258,
+  "polys": 279,
+  "tris": 506,
+  "base_tris": 506,
+  "base_faces": 279,
+  "base_vertices": 258,
+  "by_material": {
+   "419 | Ivory • keratin growth bands": 506
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Tail | scales",
+  "kind": "MESH",
+  "coll": [
+   "02  Hair horns and tail"
+  ],
+  "parent": "GPT_Body_Hair_Costume",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    -258.178,
+    -59.603,
+    -435.685
+   ],
+   [
+    76.681,
+    271.017,
+    79.787
+   ]
+  ],
+  "verts": 1499,
+  "polys": 1824,
+  "tris": 2978,
+  "base_tris": 2978,
+  "base_faces": 1824,
+  "base_vertices": 1499,
+  "by_material": {
+   "560 | Tail • pearl diamonds": 2978
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ],
+   [
+    "NODES",
+    "560 | Tail • arc compensation",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Head and hair | connected shell",
+  "kind": "MESH",
+  "coll": [
+   "02  Hair horns and tail"
+  ],
+  "parent": "GPT_Body_Hair_Costume",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    -164.081,
+    -234.285,
+    -52.26
+   ],
+   [
+    188.721,
+    209.907,
+    489.014
+   ]
+  ],
+  "verts": 9491,
+  "polys": 10310,
+  "tris": 19021,
+  "base_tris": 18068,
+  "base_faces": 9879,
+  "base_vertices": 9019,
+  "by_material": {
+   "Face | original paint and local pigment repair": 4119,
+   "Nivea | V410 • Silver underlayers": 14156,
+   "Petal | Under the chin": 58,
+   "415 | Clasp / shadow silk": 688
+  },
+  "modifiers": [
+   [
+    "NODES",
+    "621 | Brow contact",
+    true,
+    true
+   ],
+   [
+    "NODES",
+    "570 | Rest guide • before skin",
+    true,
+    true
+   ],
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ],
+   [
+    "MASK",
+    "V410 | Open the two lower loops",
+    false,
+    true
+   ],
+   [
+    "MASK",
+    "415 | Old clasp • three buried fragments",
+    false,
+    true
+   ],
+   [
+    "NODES",
+    "610 | Head masks • viewport",
+    true,
+    false
+   ],
+   [
+    "NODES",
+    "570 | Wing passage • after skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Horn.R",
+  "kind": "MESH",
+  "coll": [
+   "02  Hair horns and tail"
+  ],
+  "parent": "Head and hair | connected shell",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    44.189,
+    -105.713,
+    394.287
+   ],
+   [
+    130.615,
+    -52.49,
+    499.756
+   ]
+  ],
+  "verts": 259,
+  "polys": 285,
+  "tris": 508,
+  "base_tris": 508,
+  "base_faces": 285,
+  "base_vertices": 259,
+  "by_material": {
+   "419 | Ivory • keratin growth bands": 508
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Dress | lower hem motifs.R",
+  "kind": "MESH",
+  "coll": [
+   "03  Jewelry and trims"
+  ],
+  "parent": "GPT_Body_Hair_Costume",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    78.369,
+    -250.421,
+    -421.631
+   ],
+   [
+    122.314,
+    -159.424,
+    -215.576
+   ]
+  ],
+  "verts": 185,
+  "polys": 238,
+  "tris": 306,
+  "base_tris": 306,
+  "base_faces": 238,
+  "base_vertices": 185,
+  "by_material": {
+   "V415 | Archived clasp anchors": 215,
+   "415 | Hem diamonds • frosted silver": 91
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Shoe | toe knot.R",
+  "kind": "MESH",
+  "coll": [
+   "03  Jewelry and trims"
+  ],
+  "parent": "GPT_Body_Hair_Costume",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    156.611,
+    -59.326,
+    -484.509
+   ],
+   [
+    167.354,
+    -52.49,
+    -478.162
+   ]
+  ],
+  "verts": 27,
+  "polys": 28,
+  "tris": 36,
+  "base_tris": 36,
+  "base_faces": 28,
+  "base_vertices": 27,
+  "by_material": {
+   "Bridal | Silver • cool bezel": 36
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Shoe | ankle jewelry.R",
+  "kind": "MESH",
+  "coll": [
+   "03  Jewelry and trims"
+  ],
+  "parent": "GPT_Body_Hair_Costume",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    65.675,
+    -89.111,
+    -443.604
+   ],
+   [
+    122.314,
+    -46.632,
+    -342.041
+   ]
+  ],
+  "verts": 481,
+  "polys": 458,
+  "tris": 751,
+  "base_tris": 751,
+  "base_faces": 458,
+  "base_vertices": 481,
+  "by_material": {
+   "416 | Silver • engraved facets": 126,
+   "416 | Tassels • twisted silk and wrapped collar": 144,
+   "416 | Fittings • brushed rhodium silver": 296,
+   "416 | Lilac jacquard • shoe straps and ankle band": 185
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Wrist | cuff and tassel.R",
+  "kind": "MESH",
+  "coll": [
+   "03  Jewelry and trims"
+  ],
+  "parent": "GPT_Body_Hair_Costume",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    72.51,
+    -218.018,
+    -24.17
+   ],
+   [
+    136.963,
+    -176.514,
+    74.463
+   ]
+  ],
+  "verts": 261,
+  "polys": 279,
+  "tris": 439,
+  "base_tris": 439,
+  "base_faces": 279,
+  "base_vertices": 261,
+  "by_material": {
+   "416 | Crystal • lavender kite cut": 32,
+   "416 | Fittings • brushed rhodium silver": 105,
+   "416 | Pearl jacquard • wrist cuffs": 243,
+   "416 | Silver • engraved facets": 31,
+   "416 | Tassels • twisted silk and wrapped collar": 28
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Waist | right knot and drops",
+  "kind": "MESH",
+  "coll": [
+   "03  Jewelry and trims"
+  ],
+  "parent": "GPT_Body_Hair_Costume",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    127.197,
+    -119.525,
+    39.307
+   ],
+   [
+    180.42,
+    -42.725,
+    108.154
+   ]
+  ],
+  "verts": 245,
+  "polys": 278,
+  "tris": 432,
+  "base_tris": 432,
+  "base_faces": 278,
+  "base_vertices": 245,
+  "by_material": {
+   "416 | Tassels • twisted silk and wrapped collar": 150,
+   "416 | Fittings • brushed rhodium silver": 282
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Waist | draped chain",
+  "kind": "MESH",
+  "coll": [
+   "03  Jewelry and trims"
+  ],
+  "parent": "GPT_Body_Hair_Costume",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    35.889,
+    -88.623,
+    47.119
+   ],
+   [
+    199.463,
+    59.814,
+    108.154
+   ]
+  ],
+  "verts": 132,
+  "polys": 132,
+  "tris": 252,
+  "base_tris": 252,
+  "base_faces": 132,
+  "base_vertices": 132,
+  "by_material": {
+   "416 | Fittings • brushed rhodium silver": 188,
+   "418 | Retired waist castings": 64
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Shoe | toe knot.L",
+  "kind": "MESH",
+  "coll": [
+   "03  Jewelry and trims"
+  ],
+  "parent": "GPT_Body_Hair_Costume",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    156.499,
+    28.076,
+    -484.624
+   ],
+   [
+    167.242,
+    34.912,
+    -478.276
+   ]
+  ],
+  "verts": 27,
+  "polys": 28,
+  "tris": 36,
+  "base_tris": 36,
+  "base_faces": 28,
+  "base_vertices": 27,
+  "by_material": {
+   "Bridal | Silver • cool bezel": 36
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Dress | diagonal hem motifs.L",
+  "kind": "MESH",
+  "coll": [
+   "03  Jewelry and trims"
+  ],
+  "parent": "GPT_Body_Hair_Costume",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    166.749,
+    5.616,
+    -416.748
+   ],
+   [
+    237.549,
+    124.757,
+    -257.08
+   ]
+  ],
+  "verts": 226,
+  "polys": 293,
+  "tris": 376,
+  "base_tris": 376,
+  "base_faces": 293,
+  "base_vertices": 226,
+  "by_material": {
+   "V415 | Archived clasp anchors": 294,
+   "415 | Hem diamonds • frosted silver": 82
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Shoe | ankle jewelry.L",
+  "kind": "MESH",
+  "coll": [
+   "03  Jewelry and trims"
+  ],
+  "parent": "GPT_Body_Hair_Costume",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    70.068,
+    21.728,
+    -443.604
+   ],
+   [
+    122.314,
+    55.908,
+    -405.518
+   ]
+  ],
+  "verts": 169,
+  "polys": 131,
+  "tris": 234,
+  "base_tris": 234,
+  "base_faces": 131,
+  "base_vertices": 169,
+  "by_material": {
+   "416 | Silver • engraved facets": 76,
+   "416 | Lilac jacquard • shoe straps and ankle band": 158
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Waist | left knot and lariat",
+  "kind": "MESH",
+  "coll": [
+   "03  Jewelry and trims"
+  ],
+  "parent": "GPT_Body_Hair_Costume",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    79.346,
+    13.428,
+    -95.459
+   ],
+   [
+    207.275,
+    95.088,
+    108.154
+   ]
+  ],
+  "verts": 840,
+  "polys": 999,
+  "tris": 1577,
+  "base_tris": 1577,
+  "base_faces": 999,
+  "base_vertices": 840,
+  "by_material": {
+   "416 | Tassels • twisted silk and wrapped collar": 428,
+   "416 | Fittings • brushed rhodium silver": 806,
+   "418 | Retired waist castings": 343
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Wrist | cuff and tassel.L",
+  "kind": "MESH",
+  "coll": [
+   "03  Jewelry and trims"
+  ],
+  "parent": "GPT_Body_Hair_Costume",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    67.139,
+    163.33,
+    -24.17
+   ],
+   [
+    138.428,
+    191.65,
+    63.721
+   ]
+  ],
+  "verts": 122,
+  "polys": 143,
+  "tris": 194,
+  "base_tris": 194,
+  "base_faces": 143,
+  "base_vertices": 122,
+  "by_material": {
+   "416 | Crystal • lavender kite cut": 32,
+   "416 | Fittings • brushed rhodium silver": 106,
+   "416 | Silver • engraved facets": 32,
+   "416 | Tassels • twisted silk and wrapped collar": 24
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Temple | knot and pendant.L",
+  "kind": "MESH",
+  "coll": [
+   "03  Jewelry and trims"
+  ],
+  "parent": "Head and hair | connected shell",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    144.775,
+    27.1,
+    311.279
+   ],
+   [
+    163.818,
+    54.932,
+    415.771
+   ]
+  ],
+  "verts": 333,
+  "polys": 383,
+  "tris": 600,
+  "base_tris": 600,
+  "base_faces": 383,
+  "base_vertices": 333,
+  "by_material": {
+   "416 | Tassels • twisted silk and wrapped collar": 86,
+   "416 | Fittings • brushed rhodium silver": 284,
+   "416 | Crystal • lavender kite cut": 60,
+   "V415 | Archived clasp anchors": 170
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "418 | Waist • interlocked oval links",
+  "kind": "MESH",
+  "coll": [
+   "03  Jewelry and trims"
+  ],
+  "parent": "Waist | draped chain",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    173.481,
+    -67.295,
+    47.2
+   ],
+   [
+    199.778,
+    17.998,
+    89.593
+   ]
+  ],
+  "verts": 588,
+  "polys": 273,
+  "tris": 546,
+  "base_tris": 546,
+  "base_faces": 273,
+  "base_vertices": 588,
+  "by_material": {
+   "630 | Oval silver • cutout": 546
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "418 | Follow Waist | draped chain",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "418 | Waist • chased bezels and crystal drops",
+  "kind": "MESH",
+  "coll": [
+   "03  Jewelry and trims"
+  ],
+  "parent": "Waist | left knot and lariat",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    165.792,
+    13.684,
+    -41.56
+   ],
+   [
+    199.06,
+    80.473,
+    58.894
+   ]
+  ],
+  "verts": 1488,
+  "polys": 1452,
+  "tris": 2952,
+  "base_tris": 2952,
+  "base_faces": 1452,
+  "base_vertices": 1488,
+  "by_material": {
+   "418 | Polished silver • cable and chase": 2496,
+   "416 | Crystal • lavender kite cut": 456
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "418 | Follow Waist | left knot and lariat",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "418 | Silk trim • Shoe | ankle jewelry.R",
+  "kind": "MESH",
+  "coll": [
+   "03  Jewelry and trims"
+  ],
+  "parent": "GPT_Body_Hair_Costume",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    68.759,
+    -90.299,
+    -424.798
+   ],
+   [
+    116.498,
+    -58.786,
+    -371.122
+   ]
+  ],
+  "verts": 1084,
+  "polys": 822,
+  "tris": 1554,
+  "base_tris": 1554,
+  "base_faces": 822,
+  "base_vertices": 1084,
+  "by_material": {
+   "416 | Fittings • brushed rhodium silver": 800,
+   "630 | Tassel • 23-ply silk": 754
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "418 | Silk trim • Wrist | cuff and tassel.R",
+  "kind": "MESH",
+  "coll": [
+   "03  Jewelry and trims"
+  ],
+  "parent": "GPT_Body_Hair_Costume",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    80.377,
+    -198.265,
+    23.866
+   ],
+   [
+    86.15,
+    -192.492,
+    28.309
+   ]
+  ],
+  "verts": 460,
+  "polys": 440,
+  "tris": 880,
+  "base_tris": 880,
+  "base_faces": 440,
+  "base_vertices": 460,
+  "by_material": {
+   "416 | Fittings • brushed rhodium silver": 400,
+   "416 | Tassels • twisted silk and wrapped collar": 480
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "418 | Silk trim • Waist | right knot and drops",
+  "kind": "MESH",
+  "coll": [
+   "03  Jewelry and trims"
+  ],
+  "parent": "GPT_Body_Hair_Costume",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    131.68,
+    -120.311,
+    37.505
+   ],
+   [
+    179.894,
+    -90.047,
+    73.196
+   ]
+  ],
+  "verts": 1084,
+  "polys": 822,
+  "tris": 1554,
+  "base_tris": 1554,
+  "base_faces": 822,
+  "base_vertices": 1084,
+  "by_material": {
+   "416 | Fittings • brushed rhodium silver": 800,
+   "630 | Tassel • 23-ply silk": 754
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "418 | Silk trim • Waist | left knot and lariat",
+  "kind": "MESH",
+  "coll": [
+   "03  Jewelry and trims"
+  ],
+  "parent": "GPT_Body_Hair_Costume",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    78.735,
+    16.065,
+    -98.213
+   ],
+   [
+    207.965,
+    95.815,
+    43.192
+   ]
+  ],
+  "verts": 3304,
+  "polys": 2498,
+  "tris": 4718,
+  "base_tris": 4718,
+  "base_faces": 2498,
+  "base_vertices": 3304,
+  "by_material": {
+   "416 | Fittings • brushed rhodium silver": 2400,
+   "630 | Tassel • 23-ply silk": 2318
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "418 | Silk trim • Wrist | cuff and tassel.L",
+  "kind": "MESH",
+  "coll": [
+   "03  Jewelry and trims"
+  ],
+  "parent": "GPT_Body_Hair_Costume",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    74.839,
+    168.34,
+    23.836
+   ],
+   [
+    80.932,
+    174.433,
+    28.332
+   ]
+  ],
+  "verts": 460,
+  "polys": 440,
+  "tris": 880,
+  "base_tris": 880,
+  "base_faces": 440,
+  "base_vertices": 460,
+  "by_material": {
+   "416 | Fittings • brushed rhodium silver": 400,
+   "416 | Tassels • twisted silk and wrapped collar": 480
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "418 | Silk trim • Temple | knot and pendant.L",
+  "kind": "MESH",
+  "coll": [
+   "03  Jewelry and trims"
+  ],
+  "parent": "Head and hair | connected shell",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    148.959,
+    45.124,
+    309.147
+   ],
+   [
+    159.454,
+    55.49,
+    342.615
+   ]
+  ],
+  "verts": 542,
+  "polys": 411,
+  "tris": 777,
+  "base_tris": 777,
+  "base_faces": 411,
+  "base_vertices": 542,
+  "by_material": {
+   "416 | Fittings • brushed rhodium silver": 400,
+   "630 | Tassel • 23-ply silk": 377
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Wing_R",
+  "kind": "MESH",
+  "coll": [
+   "04  Membrane wings"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    -114.526,
+    -288.205,
+    16.062
+   ],
+   [
+    76.857,
+    -72.7,
+    265.399
+   ]
+  ],
+  "verts": 591,
+  "polys": 703,
+  "tris": 1176,
+  "base_tris": 1176,
+  "base_faces": 703,
+  "base_vertices": 591,
+  "by_material": {
+   "419 | Pearl spars and lilac flight membrane": 1176
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Wing_R_Root",
+  "kind": "MESH",
+  "coll": [
+   "04  Membrane wings"
+  ],
+  "parent": "Wing_R",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    54.35,
+    -93.361,
+    216.136
+   ],
+   [
+    106.791,
+    -61.351,
+    246.539
+   ]
+  ],
+  "verts": 108,
+  "polys": 98,
+  "tris": 212,
+  "base_tris": 212,
+  "base_faces": 98,
+  "base_vertices": 108,
+  "by_material": {
+   "V4.4 | Wing root pearl": 212
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Wing_L",
+  "kind": "MESH",
+  "coll": [
+   "04  Membrane wings"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    -114.14,
+    47.3,
+    16.062
+   ],
+   [
+    76.849,
+    262.214,
+    265.402
+   ]
+  ],
+  "verts": 591,
+  "polys": 700,
+  "tris": 1176,
+  "base_tris": 1176,
+  "base_faces": 700,
+  "base_vertices": 591,
+  "by_material": {
+   "419 | Pearl spars and lilac flight membrane": 1176
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Wing_L_Root",
+  "kind": "MESH",
+  "coll": [
+   "04  Membrane wings"
+  ],
+  "parent": "Wing_L",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    54.341,
+    35.951,
+    216.136
+   ],
+   [
+    106.782,
+    67.961,
+    246.539
+   ]
+  ],
+  "verts": 108,
+  "polys": 98,
+  "tris": 212,
+  "base_tris": 212,
+  "base_faces": 98,
+  "base_vertices": 108,
+  "by_material": {
+   "V4.4 | Wing root pearl": 212
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Belt | Refit diamond 01",
+  "kind": "MESH",
+  "coll": [
+   "05  Transferred details"
+  ],
+  "parent": "Waist | left knot and lariat",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    194.305,
+    20.907,
+    42.811
+   ],
+   [
+    198.755,
+    29.096,
+    52.307
+   ]
+  ],
+  "verts": 64,
+  "polys": 52,
+  "tris": 120,
+  "base_tris": 120,
+  "base_faces": 52,
+  "base_vertices": 64,
+  "by_material": {
+   "418 | Retired waist castings": 120
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Belt | Refit diamond 03",
+  "kind": "MESH",
+  "coll": [
+   "05  Transferred details"
+  ],
+  "parent": "Waist | left knot and lariat",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    176.265,
+    65.245,
+    35.495
+   ],
+   [
+    181.752,
+    70.487,
+    47.082
+   ]
+  ],
+  "verts": 64,
+  "polys": 52,
+  "tris": 120,
+  "base_tris": 120,
+  "base_faces": 52,
+  "base_vertices": 64,
+  "by_material": {
+   "418 | Retired waist castings": 120
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Belt | Refit diamond 02",
+  "kind": "MESH",
+  "coll": [
+   "05  Transferred details"
+  ],
+  "parent": "Waist | left knot and lariat",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    187.1,
+    46.613,
+    38.925
+   ],
+   [
+    190.169,
+    52.487,
+    46.508
+   ]
+  ],
+  "verts": 64,
+  "polys": 52,
+  "tris": 120,
+  "base_tris": 120,
+  "base_faces": 52,
+  "base_vertices": 64,
+  "by_material": {
+   "418 | Retired waist castings": 120
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rig | initial skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Couture | rolled sleeve hem.L",
+  "kind": "MESH",
+  "coll": [
+   "Couture | sewn sleeve edges"
+  ],
+  "parent": "Sleeve | upper flounce.L",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    55.787,
+    61.693,
+    103.998
+   ],
+   [
+    152.725,
+    128.348,
+    169.846
+   ]
+  ],
+  "verts": 528,
+  "polys": 528,
+  "tris": 1056,
+  "base_tris": 1056,
+  "base_faces": 528,
+  "base_vertices": 528,
+  "by_material": {
+   "Bridal | Silver • cool bezel": 1056
+  },
+  "modifiers": [
+   [
+    "SURFACE_DEFORM",
+    "Follow original flounce surface",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Couture | rolled sleeve hem.R",
+  "kind": "MESH",
+  "coll": [
+   "Couture | sewn sleeve edges"
+  ],
+  "parent": "Sleeve | upper flounce.R",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    56.274,
+    -152.764,
+    103.522
+   ],
+   [
+    152.723,
+    -84.647,
+    169.845
+   ]
+  ],
+  "verts": 520,
+  "polys": 520,
+  "tris": 1040,
+  "base_tris": 1040,
+  "base_faces": 520,
+  "base_vertices": 520,
+  "by_material": {
+   "Bridal | Silver • cool bezel": 1040
+  },
+  "modifiers": [
+   [
+    "SURFACE_DEFORM",
+    "Follow original flounce surface",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Blossom | Temple.L",
+  "kind": "MESH",
+  "coll": [
+   "06  GPT blossom insignia"
+  ],
+  "parent": "Temple | knot and pendant.L",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    135.31,
+    30.844,
+    369.67
+   ],
+   [
+    168.611,
+    55.837,
+    409.973
+   ]
+  ],
+  "verts": 756,
+  "polys": 732,
+  "tris": 1488,
+  "base_tris": 1488,
+  "base_faces": 732,
+  "base_vertices": 756,
+  "by_material": {
+   "V415 | Blossom • brushed silver edge": 960,
+   "415 | Six plaits • porcelain silk": 240,
+   "Bridal | Silver • cool bezel": 288
+  },
+  "modifiers": [
+   [
+    "NODES",
+    "Mount | shallow curvature",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Blossom | Waist.L",
+  "kind": "MESH",
+  "coll": [
+   "06  GPT blossom insignia"
+  ],
+  "parent": "Waist | left knot and lariat",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    156.209,
+    35.859,
+    57.317
+   ],
+   [
+    187.389,
+    73.281,
+    97.03
+   ]
+  ],
+  "verts": 756,
+  "polys": 732,
+  "tris": 1488,
+  "base_tris": 1488,
+  "base_faces": 732,
+  "base_vertices": 756,
+  "by_material": {
+   "V415 | Blossom • brushed silver edge": 960,
+   "415 | Six plaits • porcelain silk": 240,
+   "Bridal | Silver • cool bezel": 288
+  },
+  "modifiers": [
+   [
+    "NODES",
+    "Mount | shallow curvature",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Blossom | Waist.R",
+  "kind": "MESH",
+  "coll": [
+   "06  GPT blossom insignia"
+  ],
+  "parent": "Waist | right knot and drops",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    158.125,
+    -91.982,
+    68.254
+   ],
+   [
+    186.585,
+    -54.677,
+    108.574
+   ]
+  ],
+  "verts": 756,
+  "polys": 732,
+  "tris": 1488,
+  "base_tris": 1488,
+  "base_faces": 732,
+  "base_vertices": 756,
+  "by_material": {
+   "V415 | Blossom • brushed silver edge": 960,
+   "415 | Six plaits • porcelain silk": 240,
+   "Bridal | Silver • cool bezel": 288
+  },
+  "modifiers": [
+   [
+    "NODES",
+    "Mount | shallow curvature",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Blossom | Armlet.L",
+  "kind": "MESH",
+  "coll": [
+   "06  GPT blossom insignia"
+  ],
+  "parent": "Armlet | knot.L",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    93.097,
+    84.87,
+    201.939
+   ],
+   [
+    121.017,
+    95.07,
+    231.831
+   ]
+  ],
+  "verts": 756,
+  "polys": 732,
+  "tris": 1488,
+  "base_tris": 1488,
+  "base_faces": 732,
+  "base_vertices": 756,
+  "by_material": {
+   "V415 | Blossom • brushed silver edge": 960,
+   "415 | Six plaits • porcelain silk": 240,
+   "Bridal | Silver • cool bezel": 288
+  },
+  "modifiers": [
+   [
+    "NODES",
+    "Mount | shallow curvature",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Blossom | Armlet.R",
+  "kind": "MESH",
+  "coll": [
+   "06  GPT blossom insignia"
+  ],
+  "parent": "Armlet | knot.R",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    92.918,
+    -119.185,
+    201.846
+   ],
+   [
+    121.17,
+    -109.172,
+    231.92
+   ]
+  ],
+  "verts": 756,
+  "polys": 732,
+  "tris": 1488,
+  "base_tris": 1488,
+  "base_faces": 732,
+  "base_vertices": 756,
+  "by_material": {
+   "V415 | Blossom • brushed silver edge": 960,
+   "415 | Six plaits • porcelain silk": 240,
+   "Bridal | Silver • cool bezel": 288
+  },
+  "modifiers": [
+   [
+    "NODES",
+    "Mount | shallow curvature",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Blossom | Pump.L",
+  "kind": "MESH",
+  "coll": [
+   "06  GPT blossom insignia"
+  ],
+  "parent": "Shoe | toe knot.L",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    134.759,
+    20.011,
+    -479.953
+   ],
+   [
+    159.126,
+    46.41,
+    -464.198
+   ]
+  ],
+  "verts": 121,
+  "polys": 100,
+  "tris": 200,
+  "base_tris": 200,
+  "base_faces": 100,
+  "base_vertices": 121,
+  "by_material": {
+   "630 | Blossom • silk inlay": 200
+  },
+  "modifiers": [
+   [
+    "NODES",
+    "Mount | shallow curvature",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Blossom | Pump.R",
+  "kind": "MESH",
+  "coll": [
+   "06  GPT blossom insignia"
+  ],
+  "parent": "Shoe | toe knot.R",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    135.173,
+    -70.755,
+    -480.184
+   ],
+   [
+    159.006,
+    -44.502,
+    -464.368
+   ]
+  ],
+  "verts": 121,
+  "polys": 100,
+  "tris": 200,
+  "base_tris": 200,
+  "base_faces": 100,
+  "base_vertices": 121,
+  "by_material": {
+   "630 | Blossom • silk inlay": 200
+  },
+  "modifiers": [
+   [
+    "NODES",
+    "Mount | shallow curvature",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Blossom | Hem.L",
+  "kind": "MESH",
+  "coll": [
+   "06  GPT blossom insignia"
+  ],
+  "parent": "Dress | diagonal hem motifs.L",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    156.974,
+    98.623,
+    -430.519
+   ],
+   [
+    186.783,
+    143.015,
+    -386.283
+   ]
+  ],
+  "verts": 121,
+  "polys": 100,
+  "tris": 200,
+  "base_tris": 200,
+  "base_faces": 100,
+  "base_vertices": 121,
+  "by_material": {
+   "630 | Blossom • silk inlay": 200
+  },
+  "modifiers": [
+   [
+    "NODES",
+    "Mount | shallow curvature",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Blossom | Hem.R",
+  "kind": "MESH",
+  "coll": [
+   "06  GPT blossom insignia"
+  ],
+  "parent": "Dress | lower hem motifs.R",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    65.531,
+    -192.167,
+    -433.255
+   ],
+   [
+    101.094,
+    -146.865,
+    -389.773
+   ]
+  ],
+  "verts": 121,
+  "polys": 100,
+  "tris": 200,
+  "base_tris": 200,
+  "base_faces": 100,
+  "base_vertices": 121,
+  "by_material": {
+   "630 | Blossom • silk inlay": 200
+  },
+  "modifiers": [
+   [
+    "NODES",
+    "Mount | shallow curvature",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Blossom | Apron",
+  "kind": "MESH",
+  "coll": [
+   "06  GPT blossom insignia"
+  ],
+  "parent": "Dress | diagonal hem motifs.L",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    214.961,
+    -3.034,
+    -303.268
+   ],
+   [
+    237.078,
+    34.572,
+    -264.169
+   ]
+  ],
+  "verts": 121,
+  "polys": 100,
+  "tris": 200,
+  "base_tris": 200,
+  "base_faces": 100,
+  "base_vertices": 121,
+  "by_material": {
+   "630 | Blossom • silk inlay": 200
+  },
+  "modifiers": [
+   [
+    "NODES",
+    "Mount | shallow curvature",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Blossom | Side hem.R",
+  "kind": "MESH",
+  "coll": [
+   "06  GPT blossom insignia"
+  ],
+  "parent": "Dress | lower hem motifs.R",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    88.658,
+    -247.997,
+    -270.979
+   ],
+   [
+    119.421,
+    -203.015,
+    -227.833
+   ]
+  ],
+  "verts": 121,
+  "polys": 100,
+  "tris": 200,
+  "base_tris": 200,
+  "base_faces": 100,
+  "base_vertices": 121,
+  "by_material": {
+   "630 | Blossom • silk inlay": 200
+  },
+  "modifiers": [
+   [
+    "NODES",
+    "Mount | shallow curvature",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Blossom | Side hem.L",
+  "kind": "MESH",
+  "coll": [
+   "06  GPT blossom insignia"
+  ],
+  "parent": "Dress | side cascade.L",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    93.279,
+    181.281,
+    -272.343
+   ],
+   [
+    126.055,
+    226.471,
+    -226.504
+   ]
+  ],
+  "verts": 121,
+  "polys": 100,
+  "tris": 200,
+  "base_tris": 200,
+  "base_faces": 100,
+  "base_vertices": 121,
+  "by_material": {
+   "630 | Blossom • silk inlay": 200
+  },
+  "modifiers": [
+   [
+    "NODES",
+    "Mount | shallow curvature",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Blossom | Occipital",
+  "kind": "MESH",
+  "coll": [
+   "06  GPT blossom insignia"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    -15.778,
+    -33.785,
+    287.387
+   ],
+   [
+    -1.899,
+    6.485,
+    325.675
+   ]
+  ],
+  "verts": 756,
+  "polys": 732,
+  "tris": 1488,
+  "base_tris": 1488,
+  "base_faces": 732,
+  "base_vertices": 756,
+  "by_material": {
+   "V415 | Blossom • brushed silver edge": 960,
+   "415 | Six plaits • porcelain silk": 240,
+   "Bridal | Silver • cool bezel": 288
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rear locks | weighted silver",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Clasp | Silk foundation",
+  "kind": "MESH",
+  "coll": [
+   "06  GPT blossom insignia"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    -12.89,
+    -33.349,
+    287.652
+   ],
+   [
+    0.281,
+    6.049,
+    323.948
+   ]
+  ],
+  "verts": 864,
+  "polys": 770,
+  "tris": 1724,
+  "base_tris": 1724,
+  "base_faces": 770,
+  "base_vertices": 864,
+  "by_material": {
+   "415 | Lilac silk clasp lining": 1724
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Rear locks | weighted silver",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Silver filaments | Fringe",
+  "kind": "MESH",
+  "coll": [
+   "V4.2  |  Loose locks"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    135.789,
+    -76.676,
+    375.99
+   ],
+   [
+    172.99,
+    50.133,
+    451.019
+   ]
+  ],
+  "verts": 576,
+  "polys": 420,
+  "tris": 840,
+  "base_tris": 840,
+  "base_faces": 420,
+  "base_vertices": 576,
+  "by_material": {
+   "Nivea | Tapered highlights": 840
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Follow existing locks",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Silver filaments | Temple",
+  "kind": "MESH",
+  "coll": [
+   "V4.2  |  Loose locks"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    145.364,
+    -77.912,
+    240.997
+   ],
+   [
+    179.005,
+    52.112,
+    395.481
+   ]
+  ],
+  "verts": 976,
+  "polys": 714,
+  "tris": 1428,
+  "base_tris": 1428,
+  "base_faces": 714,
+  "base_vertices": 976,
+  "by_material": {
+   "Nivea | Tapered highlights": 1428
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Follow existing locks",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Silver filaments | Back",
+  "kind": "MESH",
+  "coll": [
+   "V4.2  |  Loose locks"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    -137.813,
+    -73.909,
+    63.717
+   ],
+   [
+    67.114,
+    48.108,
+    448.568
+   ]
+  ],
+  "verts": 2176,
+  "polys": 1596,
+  "tris": 3192,
+  "base_tris": 3192,
+  "base_faces": 1596,
+  "base_vertices": 2176,
+  "by_material": {
+   "Nivea | Tapered highlights": 3192
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Follow existing locks",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "V48 | Crown fringe",
+  "kind": "MESH",
+  "coll": [
+   "V48 | Fringe detailing"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    154.729,
+    -39.126,
+    365.701
+   ],
+   [
+    184.805,
+    26.674,
+    436.651
+   ]
+  ],
+  "verts": 1470,
+  "polys": 960,
+  "tris": 1920,
+  "base_tris": 1920,
+  "base_faces": 960,
+  "base_vertices": 1470,
+  "by_material": {
+   "V48 | Silver fringe • tapered highlights": 1920
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Parent lock weights",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "V48 | Right framing locks",
+  "kind": "MESH",
+  "coll": [
+   "V48 | Fringe detailing"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    152.37,
+    -69.309,
+    329.88
+   ],
+   [
+    173.681,
+    -32.937,
+    429.155
+   ]
+  ],
+  "verts": 990,
+  "polys": 648,
+  "tris": 1296,
+  "base_tris": 1296,
+  "base_faces": 648,
+  "base_vertices": 990,
+  "by_material": {
+   "V48 | Silver fringe • tapered highlights": 1296
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Parent lock weights",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "V48 | Left framing locks",
+  "kind": "MESH",
+  "coll": [
+   "V48 | Fringe detailing"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    150.543,
+    3.557,
+    333.638
+   ],
+   [
+    161.836,
+    37.863,
+    424.85
+   ]
+  ],
+  "verts": 735,
+  "polys": 480,
+  "tris": 960,
+  "base_tris": 960,
+  "base_faces": 480,
+  "base_vertices": 735,
+  "by_material": {
+   "V48 | Silver fringe • tapered highlights": 960
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Parent lock weights",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "V410 | Wind tip.R",
+  "kind": "MESH",
+  "coll": [
+   "V4.10  |  Sculpted hair"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    -99.078,
+    -193.918,
+    -50.224
+   ],
+   [
+    -83.01,
+    -139.735,
+    8.545
+   ]
+  ],
+  "verts": 155,
+  "polys": 151,
+  "tris": 303,
+  "base_tris": 303,
+  "base_faces": 151,
+  "base_vertices": 155,
+  "by_material": {
+   "Nivea | V410 • Layered silver": 303
+  },
+  "modifiers": [
+   [
+    "NODES",
+    "570 | Rest guide • before skin",
+    true,
+    true
+   ],
+   [
+    "ARMATURE",
+    "V410 | Existing hair rig",
+    true,
+    true
+   ],
+   [
+    "NODES",
+    "570 | Wing passage • after skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "V410 | Turned tip.R",
+  "kind": "MESH",
+  "coll": [
+   "V4.10  |  Sculpted hair"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    -70.015,
+    -135.789,
+    -44.198
+   ],
+   [
+    -50.909,
+    -94.362,
+    3.174
+   ]
+  ],
+  "verts": 124,
+  "polys": 121,
+  "tris": 242,
+  "base_tris": 242,
+  "base_faces": 121,
+  "base_vertices": 124,
+  "by_material": {
+   "Nivea | V410 • Layered silver": 242
+  },
+  "modifiers": [
+   [
+    "NODES",
+    "570 | Rest guide • before skin",
+    true,
+    true
+   ],
+   [
+    "ARMATURE",
+    "V410 | Existing hair rig",
+    true,
+    true
+   ],
+   [
+    "NODES",
+    "570 | Wing passage • after skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "V410 | Turned tip.L",
+  "kind": "MESH",
+  "coll": [
+   "V4.10  |  Sculpted hair"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    -67.167,
+    59.406,
+    -26.571
+   ],
+   [
+    -47.337,
+    106.626,
+    2.686
+   ]
+  ],
+  "verts": 124,
+  "polys": 121,
+  "tris": 242,
+  "base_tris": 242,
+  "base_faces": 121,
+  "base_vertices": 124,
+  "by_material": {
+   "Nivea | V410 • Layered silver": 242
+  },
+  "modifiers": [
+   [
+    "NODES",
+    "570 | Rest guide • before skin",
+    true,
+    true
+   ],
+   [
+    "ARMATURE",
+    "V410 | Existing hair rig",
+    true,
+    true
+   ],
+   [
+    "NODES",
+    "570 | Wing passage • after skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "V410 | Wind tip.L",
+  "kind": "MESH",
+  "coll": [
+   "V4.10  |  Sculpted hair"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    -95.361,
+    109.826,
+    -59.711
+   ],
+   [
+    -77.861,
+    164.892,
+    8.057
+   ]
+  ],
+  "verts": 155,
+  "polys": 151,
+  "tris": 303,
+  "base_tris": 303,
+  "base_faces": 151,
+  "base_vertices": 155,
+  "by_material": {
+   "Nivea | V410 • Layered silver": 303
+  },
+  "modifiers": [
+   [
+    "NODES",
+    "570 | Rest guide • before skin",
+    true,
+    true
+   ],
+   [
+    "ARMATURE",
+    "V410 | Existing hair rig",
+    true,
+    true
+   ],
+   [
+    "NODES",
+    "570 | Wing passage • after skin",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "V410 | Crown.L",
+  "kind": "MESH",
+  "coll": [
+   "V4.10  |  Sculpted hair"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    -4.5,
+    -6.015,
+    308.522
+   ],
+   [
+    75.945,
+    23.985,
+    456.124
+   ]
+  ],
+  "verts": 972,
+  "polys": 956,
+  "tris": 1940,
+  "base_tris": 1940,
+  "base_faces": 956,
+  "base_vertices": 972,
+  "by_material": {
+   "Nivea | V410 • Layered silver": 1940
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "V410 | Existing hair rig",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "V410 | Crown.R",
+  "kind": "MESH",
+  "coll": [
+   "V4.10  |  Sculpted hair"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    -4.761,
+    -52.973,
+    309.786
+   ],
+   [
+    53.676,
+    -19.519,
+    449.636
+   ]
+  ],
+  "verts": 936,
+  "polys": 920,
+  "tris": 1868,
+  "base_tris": 1868,
+  "base_faces": 920,
+  "base_vertices": 936,
+  "by_material": {
+   "Nivea | V410 • Layered silver": 1868
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "V410 | Existing hair rig",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "V410 | Fall.L",
+  "kind": "MESH",
+  "coll": [
+   "V4.10  |  Sculpted hair"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    -155.696,
+    -43.049,
+    44.294
+   ],
+   [
+    -10.355,
+    15.233,
+    284.339
+   ]
+  ],
+  "verts": 1584,
+  "polys": 1568,
+  "tris": 3164,
+  "base_tris": 3164,
+  "base_faces": 1568,
+  "base_vertices": 1584,
+  "by_material": {
+   "Nivea | V410 • Layered silver": 3164
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "V410 | Existing hair rig",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "V410 | Fall.R",
+  "kind": "MESH",
+  "coll": [
+   "V4.10  |  Sculpted hair"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    -133.911,
+    -37.824,
+    81.984
+   ],
+   [
+    -5.166,
+    14.367,
+    281.791
+   ]
+  ],
+  "verts": 1314,
+  "polys": 1298,
+  "tris": 2624,
+  "base_tris": 2624,
+  "base_faces": 1298,
+  "base_vertices": 1314,
+  "by_material": {
+   "Nivea | V410 • Layered silver": 2624
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "V410 | Existing hair rig",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "V410 | Mantle.L",
+  "kind": "MESH",
+  "coll": [
+   "V4.10  |  Sculpted hair"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    -121.75,
+    22.732,
+    107.098
+   ],
+   [
+    30.706,
+    61.579,
+    353.778
+   ]
+  ],
+  "verts": 1620,
+  "polys": 1604,
+  "tris": 3236,
+  "base_tris": 3236,
+  "base_faces": 1604,
+  "base_vertices": 1620,
+  "by_material": {
+   "Nivea | V410 • Layered silver": 3236
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "V410 | Existing hair rig",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "V410 | Mantle.R",
+  "kind": "MESH",
+  "coll": [
+   "V4.10  |  Sculpted hair"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    -118.18,
+    -103.592,
+    116.714
+   ],
+   [
+    30.434,
+    -49.462,
+    358.585
+   ]
+  ],
+  "verts": 1638,
+  "polys": 1622,
+  "tris": 3272,
+  "base_tris": 3272,
+  "base_faces": 1622,
+  "base_vertices": 1638,
+  "by_material": {
+   "Nivea | V410 • Layered silver": 3272
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "V410 | Existing hair rig",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "V410 | Turn.L",
+  "kind": "MESH",
+  "coll": [
+   "V4.10  |  Sculpted hair"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    -156.17,
+    2.991,
+    21.061
+   ],
+   [
+    -74.261,
+    62.962,
+    183.567
+   ]
+  ],
+  "verts": 1134,
+  "polys": 1118,
+  "tris": 2264,
+  "base_tris": 2264,
+  "base_faces": 1118,
+  "base_vertices": 1134,
+  "by_material": {
+   "Nivea | V410 • Layered silver": 2264
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "V410 | Existing hair rig",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "V410 | Turn.R",
+  "kind": "MESH",
+  "coll": [
+   "V4.10  |  Sculpted hair"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    -156.022,
+    -92.987,
+    24.416
+   ],
+   [
+    -62.803,
+    -42.991,
+    192.995
+   ]
+  ],
+  "verts": 1134,
+  "polys": 1118,
+  "tris": 2264,
+  "base_tris": 2264,
+  "base_faces": 1118,
+  "base_vertices": 1134,
+  "by_material": {
+   "Nivea | V410 • Layered silver": 2264
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "V410 | Existing hair rig",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "V410 | Part.R",
+  "kind": "MESH",
+  "coll": [
+   "V4.10  |  Sculpted hair"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    140.603,
+    -36.286,
+    368.988
+   ],
+   [
+    183.14,
+    -6.884,
+    446.9
+   ]
+  ],
+  "verts": 648,
+  "polys": 632,
+  "tris": 1292,
+  "base_tris": 1292,
+  "base_faces": 632,
+  "base_vertices": 648,
+  "by_material": {
+   "Nivea | V410 • Layered silver": 1292
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "V410 | Existing hair rig",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "V410 | Part.L",
+  "kind": "MESH",
+  "coll": [
+   "V4.10  |  Sculpted hair"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    128.277,
+    -5.875,
+    375.973
+   ],
+   [
+    175.498,
+    18.084,
+    454.489
+   ]
+  ],
+  "verts": 576,
+  "polys": 560,
+  "tris": 1148,
+  "base_tris": 1148,
+  "base_faces": 560,
+  "base_vertices": 576,
+  "by_material": {
+   "Nivea | V410 • Layered silver": 1148
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "V410 | Existing hair rig",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "V410 | Temple.R",
+  "kind": "MESH",
+  "coll": [
+   "V4.10  |  Sculpted hair"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    141.512,
+    -65.415,
+    336.984
+   ],
+   [
+    167.537,
+    -37.89,
+    437.055
+   ]
+  ],
+  "verts": 648,
+  "polys": 632,
+  "tris": 1292,
+  "base_tris": 1292,
+  "base_faces": 632,
+  "base_vertices": 648,
+  "by_material": {
+   "Nivea | V410 • Layered silver": 1292
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "V410 | Existing hair rig",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "V410 | Temple.L",
+  "kind": "MESH",
+  "coll": [
+   "V4.10  |  Sculpted hair"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    139.629,
+    12.096,
+    338.358
+   ],
+   [
+    163.233,
+    36.112,
+    429.662
+   ]
+  ],
+  "verts": 612,
+  "polys": 596,
+  "tris": 1220,
+  "base_tris": 1220,
+  "base_faces": 596,
+  "base_vertices": 612,
+  "by_material": {
+   "Nivea | V410 • Layered silver": 1220
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "V410 | Existing hair rig",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Mouth | recess, tooth arc and tongue",
+  "kind": "MESH",
+  "coll": [
+   "4.13  |  Lips and phonemes"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    158.425,
+    -19.243,
+    331.284
+   ],
+   [
+    159.992,
+    -6.697,
+    332.494
+   ]
+  ],
+  "verts": 756,
+  "polys": 646,
+  "tris": 1272,
+  "base_tris": 1272,
+  "base_faces": 646,
+  "base_vertices": 756,
+  "by_material": {
+   "Portrait | inner lip shadow": 666,
+   "Portrait | enamel arc": 228,
+   "Portrait | soft rose tongue": 378
+  },
+  "modifiers": [
+   [
+    "SHRINKWRAP",
+    "621 | Recess",
+    true,
+    true
+   ],
+   [
+    "SHRINKWRAP",
+    "621 | Enamel and tongue",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Mouth | vermilion border",
+  "kind": "MESH",
+  "coll": [
+   "4.13  |  Lips and phonemes"
+  ],
+  "parent": "Dragon Girl | Rig",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    158.304,
+    -19.243,
+    330.135
+   ],
+   [
+    160.328,
+    -6.697,
+    332.572
+   ]
+  ],
+  "verts": 444,
+  "polys": 360,
+  "tris": 720,
+  "base_tris": 720,
+  "base_faces": 360,
+  "base_vertices": 444,
+  "by_material": {
+   "Portrait | petal glaze": 720
+  },
+  "modifiers": [
+   [
+    "SHRINKWRAP",
+    "620 | Contour contact",
+    true,
+    true
+   ],
+   [
+    "SHRINKWRAP",
+    "621 | Lip line",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Lid | VRM aperture.L",
+  "kind": "MESH",
+  "coll": [
+   "07  Eyes | B′"
+  ],
+  "parent": "",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    151.266,
+    -0.472,
+    355.69
+   ],
+   [
+    157.416,
+    18.453,
+    366.011
+   ]
+  ],
+  "verts": 3150,
+  "polys": 3016,
+  "tris": 6032,
+  "base_tris": 6032,
+  "base_faces": 3016,
+  "base_vertices": 3150,
+  "by_material": {
+   "540 | Fixed iris.L": 6032
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Head follow",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Lid | VRM 02 | eyeliner.L",
+  "kind": "MESH",
+  "coll": [
+   "07  Eyes | B′"
+  ],
+  "parent": "",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    142.939,
+    -6.702,
+    352.869
+   ],
+   [
+    159.55,
+    31.039,
+    370.953
+   ]
+  ],
+  "verts": 4677,
+  "polys": 8871,
+  "tris": 8871,
+  "base_tris": 8871,
+  "base_faces": 8871,
+  "base_vertices": 4677,
+  "by_material": {
+   "540 | Liner.L": 8871
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Head follow",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Lid | Inset.L",
+  "kind": "MESH",
+  "coll": [
+   "07  Eyes | B′"
+  ],
+  "parent": "",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    151.609,
+    -0.472,
+    359.932
+   ],
+   [
+    157.681,
+    18.453,
+    366.141
+   ]
+  ],
+  "verts": 210,
+  "polys": 104,
+  "tris": 208,
+  "base_tris": 208,
+  "base_faces": 104,
+  "base_vertices": 210,
+  "by_material": {
+   "Aubergine": 208
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Head follow",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Lid | Mucosa.L",
+  "kind": "MESH",
+  "coll": [
+   "07  Eyes | B′"
+  ],
+  "parent": "",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    151.394,
+    -0.471,
+    355.619
+   ],
+   [
+    156.909,
+    18.453,
+    363.129
+   ]
+  ],
+  "verts": 210,
+  "polys": 104,
+  "tris": 208,
+  "base_tris": 208,
+  "base_faces": 104,
+  "base_vertices": 210,
+  "by_material": {
+   "Waterline": 208
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Head follow",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Lid | VRM aperture.R",
+  "kind": "MESH",
+  "coll": [
+   "07  Eyes | B′"
+  ],
+  "parent": "",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    151.267,
+    -45.313,
+    355.69
+   ],
+   [
+    157.415,
+    -26.388,
+    366.01
+   ]
+  ],
+  "verts": 3150,
+  "polys": 3016,
+  "tris": 6032,
+  "base_tris": 6032,
+  "base_faces": 3016,
+  "base_vertices": 3150,
+  "by_material": {
+   "540 | Fixed iris.R": 6032
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Head follow",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Lid | VRM 02 | eyeliner.R",
+  "kind": "MESH",
+  "coll": [
+   "07  Eyes | B′"
+  ],
+  "parent": "",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    142.94,
+    -57.899,
+    352.869
+   ],
+   [
+    159.55,
+    -20.158,
+    370.952
+   ]
+  ],
+  "verts": 4677,
+  "polys": 8871,
+  "tris": 8871,
+  "base_tris": 8871,
+  "base_faces": 8871,
+  "base_vertices": 4677,
+  "by_material": {
+   "540 | Liner.R": 8871
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Head follow",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Lid | Inset.R",
+  "kind": "MESH",
+  "coll": [
+   "07  Eyes | B′"
+  ],
+  "parent": "",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    151.609,
+    -45.313,
+    359.932
+   ],
+   [
+    157.68,
+    -26.388,
+    366.14
+   ]
+  ],
+  "verts": 210,
+  "polys": 104,
+  "tris": 208,
+  "base_tris": 208,
+  "base_faces": 104,
+  "base_vertices": 210,
+  "by_material": {
+   "Aubergine": 208
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Head follow",
+    true,
+    true
+   ]
+  ]
+ },
+ {
+  "name": "Lid | Mucosa.R",
+  "kind": "MESH",
+  "coll": [
+   "07  Eyes | B′"
+  ],
+  "parent": "",
+  "view": true,
+  "render": true,
+  "bbox_mm": [
+   [
+    151.395,
+    -45.313,
+    355.618
+   ],
+   [
+    156.909,
+    -26.389,
+    363.131
+   ]
+  ],
+  "verts": 210,
+  "polys": 104,
+  "tris": 208,
+  "base_tris": 208,
+  "base_faces": 104,
+  "base_vertices": 210,
+  "by_material": {
+   "Waterline": 208
+  },
+  "modifiers": [
+   [
+    "ARMATURE",
+    "Head follow",
+    true,
+    true
+   ]
+  ]
+ }
+]

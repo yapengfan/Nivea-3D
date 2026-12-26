@@ -1,0 +1,215 @@
+{
+  "64": {
+    "stats": {
+      "L": {
+        "tris": 3472,
+        "bound": true,
+        "movement_mm": [
+          0.043028343468904495,
+          0.05576731488108635,
+          0.06987548619508743
+        ],
+        "original_gap_microns": [
+          -123.08783530337597,
+          52.7413321829151,
+          222.79137925435012
+        ],
+        "fit_change_microns": [
+          21.186979917375837,
+          47.81940451922817,
+          74.41671823882334
+        ]
+      },
+      "R": {
+        "tris": 3938,
+        "bound": true,
+        "movement_mm": [
+          0.02467886172235012,
+          0.08035884946584701,
+          0.09491930902004242
+        ],
+        "original_gap_microns": [
+          -152.96133263964506,
+          53.01697838988595,
+          213.44339804185708
+        ],
+        "fit_change_microns": [
+          11.036450005663667,
+          54.48456128796373,
+          107.80766120155674
+        ]
+      }
+    },
+    "delta": 22230,
+    "total": 233003,
+    "changed": {
+      "Hand.R": [
+        15752,
+        3938
+      ],
+      "Hand.L": [
+        13888,
+        3472
+      ]
+    }
+  },
+  "65": {
+    "stats": 8928,
+    "delta": 25560,
+    "total": 207443,
+    "changed": {
+      "Blossom | Temple.L": [
+        5748,
+        1488
+      ],
+      "Blossom | Waist.L": [
+        5748,
+        1488
+      ],
+      "Blossom | Waist.R": [
+        5748,
+        1488
+      ],
+      "Blossom | Armlet.L": [
+        5748,
+        1488
+      ],
+      "Blossom | Armlet.R": [
+        5748,
+        1488
+      ],
+      "Blossom | Occipital": [
+        5748,
+        1488
+      ]
+    }
+  },
+  "66": {
+    "stats": {
+      "417 | Piping • train": [
+        5856,
+        2196
+      ],
+      "417 | Piping • cascade.R": [
+        3424,
+        1284
+      ],
+      "417 | Piping • cascade.L": [
+        2976,
+        1116
+      ],
+      "Couture | rolled sleeve hem.L": [
+        3616,
+        1056
+      ],
+      "Couture | rolled sleeve hem.R": [
+        3664,
+        1040
+      ]
+    },
+    "delta": 12844,
+    "total": 194599,
+    "changed": {
+      "417 | Piping • train": [
+        5856,
+        2196
+      ],
+      "417 | Piping • cascade.R": [
+        3424,
+        1284
+      ],
+      "417 | Piping • cascade.L": [
+        2976,
+        1116
+      ],
+      "Couture | rolled sleeve hem.L": [
+        3616,
+        1056
+      ],
+      "Couture | rolled sleeve hem.R": [
+        3664,
+        1040
+      ]
+    }
+  },
+  "67": {
+    "stats": {
+      "Silver filaments | Back": [
+        6384,
+        3192
+      ],
+      "Silver filaments | Temple": [
+        2856,
+        1428
+      ],
+      "Silver filaments | Fringe": [
+        1680,
+        840
+      ],
+      "V48 | Crown fringe": [
+        7680,
+        1920
+      ],
+      "V48 | Left framing locks": [
+        3840,
+        960
+      ],
+      "V48 | Right framing locks": [
+        5184,
+        1296
+      ]
+    },
+    "delta": 17988,
+    "total": 176611,
+    "changed": {
+      "Silver filaments | Fringe": [
+        1680,
+        840
+      ],
+      "Silver filaments | Temple": [
+        2856,
+        1428
+      ],
+      "Silver filaments | Back": [
+        6384,
+        3192
+      ],
+      "V48 | Crown fringe": [
+        7680,
+        1920
+      ],
+      "V48 | Right framing locks": [
+        5184,
+        1296
+      ],
+      "V48 | Left framing locks": [
+        3840,
+        960
+      ]
+    }
+  },
+  "68": {
+    "stats": {
+      "Garter | fitted clasps.R": [
+        4764,
+        1612
+      ],
+      "418 | Waist • chased bezels and crystal drops": [
+        6024,
+        2952
+      ]
+    },
+    "delta": 6224,
+    "total": 170387,
+    "changed": {
+      "Garter | fitted clasps.R": [
+        4764,
+        1612
+      ],
+      "418 | Waist • chased bezels and crystal drops": [
+        6024,
+        2952
+      ]
+    }
+  }
+}

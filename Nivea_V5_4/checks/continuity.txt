@@ -1,5 +1,0 @@
-Nivea_V5.4.blend 97 meshes / 616 frames. Rig f46b31ba6c2b head 5f704bb15fde clasps 7183bdfbdb1a edge error 1.077117914860537e-07
-Triangle count 306434 Packed images 39
-Nivea_V5.3_Iris.blend 89 meshes / 616 frames. Rig f46b31ba6c2b head 5f704bb15fde clasps 7183bdfbdb1a edge error 1.077117914860537e-07
-Triangle count 275796 Packed images 38
-PASS 729 checks

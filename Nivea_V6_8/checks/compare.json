@@ -1,0 +1,57 @@
+{
+  "vs_review_B_8bit": {
+    "hand": {
+      "mean": 5.094430789269133e-05,
+      "maximum": 1,
+      "pixels": 97
+    },
+    "temple": {
+      "mean": 5.85844093735055e-05,
+      "maximum": 1,
+      "pixels": 98
+    },
+    "sleeve": {
+      "mean": 4.782039665760596e-05,
+      "maximum": 1,
+      "pixels": 76
+    },
+    "frontlock": {
+      "mean": 4.719004719004719e-05,
+      "maximum": 1,
+      "pixels": 88
+    },
+    "garter": {
+      "mean": 5.9849076242518865e-05,
+      "maximum": 1,
+      "pixels": 92
+    },
+    "full": {
+      "mean": 5.085271317829457e-05,
+      "maximum": 1,
+      "pixels": 164
+    }
+  },
+  "changed_mesh_payloads_vs_63": [
+    "Hand | rose nails.L",
+    "Hand | rose nails.R",
+    "Garter | fitted clasps.R",
+    "417 | Piping • train",
+    "417 | Piping • cascade.R",
+    "417 | Piping • cascade.L",
+    "418 | Waist • chased bezels and crystal drops",
+    "Couture | rolled sleeve hem.L",
+    "Couture | rolled sleeve hem.R",
+    "Blossom | Temple.L",
+    "Blossom | Waist.L",
+    "Blossom | Waist.R",
+    "Blossom | Armlet.L",
+    "Blossom | Armlet.R",
+    "Blossom | Occipital",
+    "Silver filaments | Fringe",
+    "Silver filaments | Temple",
+    "Silver filaments | Back",
+    "V48 | Crown fringe",
+    "V48 | Right framing locks",
+    "V48 | Left framing locks"
+  ]
+}
