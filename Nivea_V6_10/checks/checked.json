@@ -1,0 +1,109 @@
+{
+  "version": "6.10",
+  "source": "d5c7954d6675460a17279a90cc731726e8a5f3ce37e7fe02f56bb30e85ef611b",
+  "sha256": "27aa62894a291d8c166096931299d740e0436f362815f2deb2f09af23946a449",
+  "frames": {
+    "1": {
+      "nape_mm2": 2.4314,
+      "uv_visible": 3550,
+      "atlas_sha256": "c75ed0e3abf1c5d6625cc2551a7971a26785ed70c527a6dd3cd533aba6c85e72"
+    },
+    "41": {
+      "nape_mm2": 2.4872,
+      "uv_visible": 3550,
+      "atlas_sha256": "c75ed0e3abf1c5d6625cc2551a7971a26785ed70c527a6dd3cd533aba6c85e72"
+    },
+    "42": {
+      "nape_mm2": 2.4887,
+      "uv_visible": 3550,
+      "atlas_sha256": "c75ed0e3abf1c5d6625cc2551a7971a26785ed70c527a6dd3cd533aba6c85e72"
+    },
+    "57": {
+      "nape_mm2": 2.5039,
+      "uv_visible": 3550,
+      "atlas_sha256": "c75ed0e3abf1c5d6625cc2551a7971a26785ed70c527a6dd3cd533aba6c85e72"
+    },
+    "166": {
+      "nape_mm2": 2.3616,
+      "uv_visible": 3550,
+      "atlas_sha256": "c75ed0e3abf1c5d6625cc2551a7971a26785ed70c527a6dd3cd533aba6c85e72"
+    },
+    "267": {
+      "nape_mm2": 2.5293,
+      "uv_visible": 3550,
+      "atlas_sha256": "c75ed0e3abf1c5d6625cc2551a7971a26785ed70c527a6dd3cd533aba6c85e72"
+    },
+    "365": {
+      "nape_mm2": 2.5453,
+      "uv_visible": 3550,
+      "atlas_sha256": "c75ed0e3abf1c5d6625cc2551a7971a26785ed70c527a6dd3cd533aba6c85e72"
+    },
+    "465": {
+      "nape_mm2": 2.5366,
+      "uv_visible": 3550,
+      "atlas_sha256": "c75ed0e3abf1c5d6625cc2551a7971a26785ed70c527a6dd3cd533aba6c85e72"
+    },
+    "568": {
+      "nape_mm2": 2.4331,
+      "uv_visible": 3550,
+      "atlas_sha256": "c75ed0e3abf1c5d6625cc2551a7971a26785ed70c527a6dd3cd533aba6c85e72"
+    },
+    "616": {
+      "nape_mm2": 2.4313,
+      "uv_visible": 3550,
+      "atlas_sha256": "c75ed0e3abf1c5d6625cc2551a7971a26785ed70c527a6dd3cd533aba6c85e72"
+    }
+  },
+  "maps": 52,
+  "bones": 199,
+  "strips": [
+    [
+      "600 | Serene_Breathing",
+      "600 | Serene_Breathing",
+      1.0,
+      121.0
+    ],
+    [
+      "600 | Graceful_Bow",
+      "600 | Graceful_Bow",
+      121.0,
+      217.0
+    ],
+    [
+      "600 | Heart_To_Chest",
+      "600 | Heart_To_Chest",
+      217.0,
+      313.0
+    ],
+    [
+      "600 | Two_Hand_Welcome",
+      "600 | Two_Hand_Welcome",
+      313.0,
+      417.0
+    ],
+    [
+      "600 | Look_Around_Shy",
+      "600 | Look_Around_Shy",
+      417.0,
+      521.0
+    ],
+    [
+      "600 | Joyful_Sway",
+      "600 | Joyful_Sway",
+      521.0,
+      617.0
+    ]
+  ],
+  "actions": 18,
+  "rig_equal": true,
+  "original_uv_and_weights_equal": true,
+  "unchanged_meshes": 97,
+  "visible": {
+    "verts": 92754,
+    "polys": 98079,
+    "tris": 170443,
+    "base_tris": 163999,
+    "base_faces": 95084,
+    "base_vertices": 89428
+  }
+}

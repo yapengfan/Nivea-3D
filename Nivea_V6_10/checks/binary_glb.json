@@ -1,0 +1,24 @@
+{
+  "glb_sha256": "6063393a99a4931b611a1fda3dbda069d6ce6604f87f62c0c4a75893b9c053b2",
+  "images": {
+    "Nivea_Body_BaseColor_4K.png": {
+      "matched_pixels": true,
+      "sha256": "3bdf7a122d4840ce06d7d56d0f2135443a0b318344a102e9ec8d1d9111e30318",
+      "width": 4096,
+      "height": 4096
+    },
+    "Nivea_Body_ORM_4K.png": {
+      "matched_pixels": true,
+      "sha256": "c4f07a1409fb395332e1bf308c6c54a4527a56e75fda08ae639d96f354497a6d",
+      "width": 4096,
+      "height": 4096
+    }
+  },
+  "positions_normals_finite": true,
+  "normalized_weights": true,
+  "max_weight_error": 2.384185791015625e-07,
+  "max_uv_error": 2.9802322387695312e-08,
+  "triangles": 33828,
+  "meshes": 14,
+  "joints": 199
+}

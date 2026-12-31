@@ -4,3 +4,6 @@
 *.py text eol=lf
 *.json text eol=lf
 *.md text eol=lf
+*.glb binary
+*.ps1 text eol=lf
+Nivea_V6_10/history/eyes69/scripts/surface.json -text
