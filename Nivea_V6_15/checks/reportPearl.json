@@ -1,0 +1,19 @@
+{
+  "size": 4096,
+  "width": 5324,
+  "height": 5320,
+  "charts": 1146,
+  "fill": 0.44865,
+  "padding": 10,
+  "active_texels": 6828665,
+  "interior_overlap_pixels": 0,
+  "tri_count": 54691,
+  "zero_uv_count": 0,
+  "microcharts": 2817,
+  "strip_pixels": 404,
+  "geometric_overlap": 0,
+  "min_area_px": 0.3156045973300934,
+  "missing_texels": 0,
+  "alpha": false,
+  "texels_below_50pct_alpha": 0
+}

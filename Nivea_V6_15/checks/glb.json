@@ -1,0 +1,39 @@
+{
+  "nodes": 291,
+  "meshes": 92,
+  "triangles": 177408,
+  "vertices": 141035,
+  "joints": 199,
+  "materials": 16,
+  "maps": 10,
+  "corrected_meshes": 55,
+  "clips": {
+    "Serene_Breathing": [
+      1,
+      121
+    ],
+    "Graceful_Bow": [
+      121,
+      217
+    ],
+    "Heart_To_Chest": [
+      217,
+      313
+    ],
+    "Two_Hand_Welcome": [
+      313,
+      417
+    ],
+    "Look_Around_Shy": [
+      417,
+      521
+    ],
+    "Joyful_Sway": [
+      521,
+      617
+    ]
+  },
+  "channels": 252,
+  "bytes": 97366824,
+  "sha256": "da059770df5e438bbef64c33d4a2111967feee8710d30f8c3050146e34fbbfcb"
+}

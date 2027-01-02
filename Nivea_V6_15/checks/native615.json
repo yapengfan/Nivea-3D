@@ -1,0 +1,64 @@
+{
+  "version": "6.15",
+  "packed": 56,
+  "frame_range": [
+    1,
+    616
+  ],
+  "fps": 24,
+  "meshes": 98,
+  "visible": 95,
+  "evaluated_triangles_frame_1": 174605,
+  "armature": 199,
+  "wardrobe": [
+    "Wings",
+    "Tail",
+    "Horns",
+    "Temple clasp",
+    "Waist jewelry",
+    "Long flounces",
+    "Garter clasp",
+    "Sleeve knots",
+    "Hem knots"
+  ],
+  "clips": [
+    [
+      "600 | Serene_Breathing",
+      1.0,
+      121.0
+    ],
+    [
+      "600 | Graceful_Bow",
+      121.0,
+      217.0
+    ],
+    [
+      "600 | Heart_To_Chest",
+      217.0,
+      313.0
+    ],
+    [
+      "600 | Two_Hand_Welcome",
+      313.0,
+      417.0
+    ],
+    [
+      "600 | Look_Around_Shy",
+      417.0,
+      521.0
+    ],
+    [
+      "600 | Joyful_Sway",
+      521.0,
+      617.0
+    ]
+  ],
+  "motion_track": "614 | Secondary • Inertia",
+  "all_actions": 19,
+  "base_actions_preserved": 18,
+  "unresolved_drivers": [],
+  "sha256": "e328ffbc850fc218ef906802dcf49183af53820a9b0b2d4f7896089bb115d0c1",
+  "baseline": "6.10",
+  "original_actions_same": true,
+  "baseline_sha256": "fedaa87c3dae17093c2f1e26d598e6ead070eda9bfa78f07dc3363cbe5d32297"
+}
